@@ -1,0 +1,10 @@
+name: UpdateNotifier
+version: 1.0.0
+api: 2.0.0
+main: org.powernukkitx.updatenotifier.UpdateNotifier
+author: xRookieFight
+description: "Notifies you when there is a new update available"
+
+permissions:
+  updatenotifier.notify:
+    default: op

@@ -1,0 +1,5 @@
+# UpdateNotifier configuration
+repository-url: "PowerNukkitX/PowerNukkitX"
+notify:
+  message: "§5New update is available! You can download it from: §f%repositoryUrl%"
+  notify-join: true # Notifies the player if the player has permission "updatenotifier.notify"
