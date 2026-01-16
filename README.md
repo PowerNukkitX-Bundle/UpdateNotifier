@@ -99,5 +99,4 @@ If enabled, players will be notified **when they join the server**, provided the
 
 ## 📄 License
 
-This project is open-source.
-Feel free to modify, improve, and contribute.
+This project has MIT license.
