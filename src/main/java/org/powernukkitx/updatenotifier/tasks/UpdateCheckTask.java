@@ -1,8 +1,8 @@
 package org.powernukkitx.updatenotifier.tasks;
 
-import cn.nukkit.Nukkit;
-import cn.nukkit.Server;
-import cn.nukkit.scheduler.AsyncTask;
+import org.powernukkitx.PowerNukkitX;
+import org.powernukkitx.Server;
+import org.powernukkitx.scheduler.AsyncTask;
 import org.powernukkitx.updatenotifier.UpdateNotifier;
 import org.powernukkitx.updatenotifier.config.Configuration;
 import org.jetbrains.annotations.NotNull;
@@ -52,7 +52,7 @@ public class UpdateCheckTask extends AsyncTask {
 
         Configuration configuration = UpdateNotifier.getConfiguration();
 
-        if (result.toString().equals(Nukkit.GIT_COMMIT)){
+        if (result.toString().equals(PowerNukkitX.GIT_COMMIT)){
             server.getLogger().debug("There is no update available.");
         } else {
             server.getLogger().info(configuration.getNotifyMessage().replace("%repositoryUrl%", "https://github.com/"+configuration.getRepositoryUrl()+"/releases"));

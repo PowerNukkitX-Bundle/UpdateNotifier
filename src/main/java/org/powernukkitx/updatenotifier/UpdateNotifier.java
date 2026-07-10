@@ -1,6 +1,6 @@
 package org.powernukkitx.updatenotifier;
 
-import cn.nukkit.plugin.PluginBase;
+import org.powernukkitx.plugin.PluginBase;
 import org.powernukkitx.updatenotifier.config.Configuration;
 import org.powernukkitx.updatenotifier.listener.EventListener;
 import org.powernukkitx.updatenotifier.tasks.UpdateCheckTask;
